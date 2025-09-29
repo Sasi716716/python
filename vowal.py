@@ -1,0 +1,7 @@
+s=input()
+a=s.count('a')
+e=s.count('e')
+i=s.count('i')
+o=s.count('o')
+u=s.count('u')
+print(f"count a vowels is:{a,e,i,o,u}")
